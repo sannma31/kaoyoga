@@ -1,5 +1,5 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ニコトレ プライバシーポリシー</title><style>:root{--bg:#fff8f6;--ink:#2b2226;--sub:#6f6166;--accent:#d9667f;--card:#ffffff;--line:#f0dfe2}
+<title>ニコトレ プライバシーポリシー / Privacy Policy</title><style>:root{--bg:#fff8f6;--ink:#2b2226;--sub:#6f6166;--accent:#d9667f;--card:#ffffff;--line:#f0dfe2}
 @media (prefers-color-scheme:dark){:root{--bg:#141016;--ink:#f3ecef;--sub:#b4a6ac;--accent:#f08aa0;--card:#1e1820;--line:#2e2530}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.85;font-size:16px}
 main{max-width:720px;margin:0 auto;padding:40px 18px 80px}
@@ -9,40 +9,98 @@ h1{font-size:26px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px;color:var(-
 a{color:var(--accent)}ul{padding-left:1.2em}nav{margin-top:40px;font-size:14px}
 .brand{display:flex;align-items:center;gap:12px;margin-bottom:22px}.brand img{width:56px;height:56px;border-radius:13px}
 </style></head><body><main>
-<div class="brand"><div><h1>プライバシーポリシー</h1><div class="sub">ニコトレ（iOSアプリ）｜最終更新日：2026年11月19日</div></div></div>
+<h1>プライバシーポリシー</h1><div class="sub">ニコトレ（iOSアプリ）｜最終更新日：2026年11月24日</div>
 
-<div class="card"><strong>かんたんに言うと：</strong>ニコトレは、顔の映像や顔のデータを外部に送信しません。アカウント登録もありません。記録はすべてあなたのiPhoneの中だけに保存されます。</div>
+<div class="card"><strong>かんたんに言うと：</strong>ニコトレは、TrueDepthカメラで取得した顔のデータ（Face Data）を、表情の動きを点数にするためだけに、iPhoneの中で使います。顔のデータは外部に送信せず、第三者と共有することもありません。アカウント登録もありません。</div>
 
-<h2>1. 取得する情報と使いみち</h2>
-<p>本アプリは、表情の動きを計測するためにiPhoneの前面カメラ（TrueDepthカメラ）と、AppleのARKitによる顔の情報（顔の形の点の位置、表情の動きの量）を使います。</p>
+<h2 id="face-data">1. 顔のデータ（Face Data）の取り扱い</h2>
+<h3>1-1. 取得する顔のデータ</h3>
+<p>本アプリは、AppleのARKit（ARFaceTrackingConfiguration）を通じて、iPhoneのTrueDepthカメラから次の情報を取得します。</p>
 <ul>
-<li><strong>顔のデータ（Face Data）</strong>：口角・ほお・目もとなどの動きの大きさや左右差を、その場で点数にするためだけに使います。</li>
-<li><strong>記録用の写真</strong>：顔チェックのときの写真を、変化を見比べるためにアプリ内に保存します（1日1組まで）。設定画面でオフにできます。</li>
-<li><strong>記録</strong>：診断の点数、トレーニングの時間、ゲームの記録、ポイントなどの数値。</li>
+<li>表情の動きの量（ARKitのブレンドシェイプ係数：口角、口の開き、ほお、まぶた、眉、舌などの動きを0〜1で表す数値）</li>
+<li>顔の形状（ARKitの顔ジオメトリ：顔の表面の約1,220点の3D位置）と、顔の向き・カメラからの距離</li>
+<li>前面カメラの映像（画面に自分の顔を表示するため、および任意の記録用写真を撮るため）</li>
+</ul>
+<h3>1-2. 利用目的</h3>
+<p>顔のデータは、次の目的のためだけに使います。</p>
+<ul>
+<li>表情の動きの大きさ・キープ時間・左右のバランスを計算して、点数として表示すること</li>
+<li>表情で操作するゲーム（例：口を開けるとジャンプ）でキャラクターを動かすこと</li>
+<li>記録用の写真を、毎回同じ角度・距離で撮れるように案内すること</li>
+</ul>
+<p>顔のデータを、広告、マーケティング、本人確認・個人の特定、ユーザーのプロフィール作成、その他上記以外の目的に使うことはありません。</p>
+<h3>1-3. 保存（どこに・何を）</h3>
+<ul>
+<li>表情の動きの量・顔の形状（3D）・カメラ映像は、計測中にiPhoneのメモリ上でリアルタイムに処理するだけで、そのままの形では保存しません。</li>
+<li>保存するのは、計算結果の数値（点数、動きの大きさのmm換算値、左右差など）と、ゲームの反応を合わせるための調整値（いつもの表情と大きく動かしたときの数値）だけです。</li>
+<li>記録用の写真（任意・1日1組まで）を保存する場合は、写真と一緒に、撮影時の顔の向き・距離と、目・鼻・口角・あごの位置（写真上の数点の座標）を保存します。これは見比べ用のガイド線を表示するためです。写真の保存は、アプリの「設定」でオフにできます。</li>
+<li>これらはすべて、お使いのiPhoneのアプリ内（アプリ専用の保存領域）にのみ保存されます。開発者のサーバーやクラウドには保存しません。写真はiCloudバックアップの対象外に設定しています。なお、数値の記録は、ユーザーご自身が設定したiPhoneのバックアップ（iCloudバックアップ等）に、ほかのアプリのデータと同様に含まれる場合があります。開発者がこれにアクセスすることはできません。</li>
+</ul>
+<h3>1-4. 共有・第三者提供</h3>
+<p>顔のデータ（および顔のデータから計算した数値・写真）は、開発者を含め、外部に送信しません。第三者と共有・販売・提供することはありません。本アプリには、広告・行動分析・トラッキングのためのツールは含まれていません。</p>
+<h3>1-5. 保存期間と削除</h3>
+<ul>
+<li>保存した数値と写真は、ユーザーが削除するまでiPhone内に残ります。</li>
+<li>アプリの「設定」→「すべての記録を削除」で、点数・写真・調整値などを一度にすべて削除できます。</li>
+<li>アプリを削除した場合も、端末内のすべてのデータが消去されます。</li>
 </ul>
 
-<h2>2. 保存場所と送信について</h2>
-<ul>
-<li>顔のデータ・写真・記録は、すべてお使いのiPhoneの中（アプリ内）にのみ保存されます。</li>
-<li>開発者のサーバーや第三者のサーバーには送信しません。広告、行動分析、トラッキングのツールも使っていません。</li>
-<li>写真はiCloudバックアップの対象外に設定しています。</li>
-<li>顔のデータを広告、マーケティング、個人の特定、第三者への提供に使うことはありません。</li>
-</ul>
+<h2>2. 顔のデータ以外に保存する情報</h2>
+<p>トレーニングの時間や回数、ゲームの記録、ポイント、ニックネーム・目標などの設定を、iPhoneのアプリ内にのみ保存します。外部には送信しません。</p>
 
-<h2>3. 保存期間と削除</h2>
-<p>データは、あなたが削除するまで端末内に残ります。アプリの「設定」→「すべての記録を削除」で、記録・写真・ポイントなどを一度に削除できます。アプリを削除した場合も、すべてのデータが端末から消去されます。</p>
-
-<h2>4. 写真アプリへの保存</h2>
+<h2>3. 写真アプリへの保存</h2>
 <p>シェア用の画像を保存するときだけ、写真アプリへの追加の許可をお願いします。写真ライブラリの中身を読み取ることはありません。</p>
 
-<h2>5. お子さまの情報</h2>
+<h2>4. お子さまの情報</h2>
 <p>本アプリは個人を特定できる情報を収集しません。</p>
 
-<h2>6. 本ポリシーの変更</h2>
+<h2>5. 本ポリシーの変更</h2>
 <p>内容を変更する場合は、このページで更新日とともにお知らせします。</p>
 
-<h2>7. お問い合わせ</h2>
+<h2>6. お問い合わせ</h2>
 <p><a href="./">サポートページ</a>からご連絡ください。</p>
 
-<nav><a href="./">サポート</a></nav>
+<hr style="margin:48px 0;border:none;border-top:1px solid var(--line)">
+
+<h1 id="en">Privacy Policy (English)</h1><div class="sub">Nikotore (iOS app) | Last updated: November 24, 2026</div>
+
+<h2 id="face-data-en">1. Face Data</h2>
+<h3>1-1. What face data the app collects</h3>
+<p>Using Apple's ARKit (ARFaceTrackingConfiguration), the app accesses the following information from the iPhone's TrueDepth camera:</p>
+<ul>
+<li>Facial expression values (ARKit blend shape coefficients, 0–1 values for the movement of the mouth corners, jaw, cheeks, eyelids, brows, tongue, etc.)</li>
+<li>Face geometry (ARKit face mesh: about 1,220 3D points on the face surface), head orientation, and distance from the camera</li>
+<li>The front camera image (to show the user's own face on screen and to take optional progress photos)</li>
+</ul>
+<h3>1-2. Purpose of use</h3>
+<p>Face data is used only to:</p>
+<ul>
+<li>calculate and display a score for how much the user moves their facial muscles, how long they hold a movement, and the left/right balance;</li>
+<li>control the character in the face-controlled game (for example, opening the mouth makes the character jump);</li>
+<li>guide the user to take progress photos at the same angle and distance each time.</li>
+</ul>
+<p>Face data is never used for advertising, marketing, authentication or identification, user profiling, or any other purpose.</p>
+<h3>1-3. Storage</h3>
+<ul>
+<li>Blend shape values, face geometry and the camera feed are processed in real time in the iPhone's memory during a session and are not stored in raw form.</li>
+<li>The app stores only derived numbers (scores, movement amounts converted to millimeters, left/right differences) and calibration values for the game (the user's neutral and maximum expression values).</li>
+<li>If the user keeps optional progress photos (up to one set per day), the app stores the photo together with the head angle, distance, and a few 2D landmark positions on the photo (eyes, nose, mouth corners, chin) used to draw comparison guides. Photo saving can be turned off in the app's Settings.</li>
+<li>All of this is stored only on the user's iPhone, inside the app's sandbox. Nothing is stored on the developer's servers or in any cloud service operated by the developer. Photos are excluded from iCloud backup. The numeric records may be included in the user's own device backup (such as iCloud Backup) in the same way as other app data; the developer has no access to it.</li>
+</ul>
+<h3>1-4. Sharing with third parties</h3>
+<p>Face data (and any numbers or photos derived from it) is never transmitted off the device, including to the developer, and is never shared with, sold to, or disclosed to any third party. The app contains no advertising, analytics, or tracking SDKs.</p>
+<h3>1-5. Retention and deletion</h3>
+<ul>
+<li>Stored numbers and photos remain on the iPhone until the user deletes them.</li>
+<li>The user can delete all scores, photos and calibration values at once from Settings &gt; "すべての記録を削除" (Delete all records).</li>
+<li>Deleting the app also removes all of its data from the device.</li>
+</ul>
+
+<h2>2. Other information</h2>
+<p>Training time and counts, game records, points, and settings such as nickname and goals are stored only on the iPhone and are not transmitted.</p>
+
+<h2>3. Contact</h2>
+<p>Please contact us via the <a href="./">support page</a>.</p>
+
+<nav><a href="./">サポート / Support</a></nav>
 </main></body></html>
